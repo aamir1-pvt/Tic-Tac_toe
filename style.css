@@ -1,66 +1,96 @@
 *{
-    margin: 0;
-    padding: 0;
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
 
-}
 body{
-    background-color: #548687;
-    text-align: center;
+background-color:#548687;
+text-align:center;
+font-family:Arial;
 }
+
+h1{
+margin-top:20px;
+}
+
+#turn{
+margin-top:10px;
+}
+
+.scoreboard{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:10px;
+font-size:18px;
+}
+
 .container{
-    height: 70vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1.5vmin;
+height:70vh;
+display:flex;
+align-items:center;
+justify-content:center;
 }
+
 .game{
-    height: 60vmin;
-    width: 60vmin;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.5vmin;
-    align-items: center;
+height:60vmin;
+width:60vmin;
+display:flex;
+flex-wrap:wrap;
+gap:1.5vmin;
+justify-content:center;
+align-items:center;
 }
+
 .box{
-    height: 18vmin;
-    width: 18vmin; 
-    border-radius: 1rem;
-    border: none;
-    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
-    font-size: 8vmin;
-    color: #b0413e;
-    background-color: #ffffc7;
+height:18vmin;
+width:18vmin;
+border:none;
+border-radius:1rem;
+font-size:8vmin;
+color:#b0413e;
+background-color:#ffffc7;
+box-shadow:0 0 1rem rgba(0,0,0,0.3);
 }
+
+.box:hover{
+cursor:pointer;
+transform:scale(1.05);
+transition:0.2s;
+}
+
 #reset-btn{
-    padding: 1rem;
-    font-size: 1.25rem;
-    background-color: #191913;
-    color: white;
-    border-radius: 1rem;
-    border: none;
+padding:1rem;
+font-size:1.2rem;
+background:#191913;
+color:white;
+border:none;
+border-radius:1rem;
 }
+
 #new-btn{
-     padding: 1rem;
-    font-size: 0.90rem;
-    background-color: #191913;
-    color: white;
-    border-radius: 1rem;
-    border: none;
+padding:1rem;
+background:#191913;
+color:white;
+border:none;
+border-radius:1rem;
 }
+
 #msg{
-    color: #ffffc7;
-    font-size: 5vmin;
+font-size:5vmin;
+color:#ffffc7;
 }
+
 .msg-container{
-    height: 100vmin;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: 4rem;    
+height:100vmin;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:4rem;
 }
+
 .hide{
-    display: none;
+display:none;
 }
